@@ -6,6 +6,8 @@ Rule-based transaction monitoring built fully in Microsoft Excel. I reviewed 10,
 
 > **Status (Nov 2026):** the data, rules and results below are final. The finished Excel workbook with the dashboard is being rebuilt and will be added to this repo.
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Results
 
 | Measure | Value |
